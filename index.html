@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>标图 - 登录</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        grayBg: '#F5F7FA'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-grayBg min-h-screen flex flex-col">
+    <header class="w-full bg-white shadow-sm py-4 px-6">
+        <div class="max-w-4xl mx-auto flex items-center justify-between">
+            <div class="text-xl font-bold text-primary">标图</div>
+            <nav class="hidden md:flex gap-6 text-gray-600">
+                <a href="#" class="hover:text-primary transition-colors">首页</a>
+                <a href="#" class="hover:text-primary transition-colors">功能</a>
+                <a href="#" class="hover:text-primary transition-colors">帮助</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center px-4 py-12">
+        <div class="bg-white rounded-xl shadow-md p-8 w-full max-w-md">
+            <h1 class="text-2xl font-bold text-center text-gray-800 mb-2">欢迎回来！</h1>
+            <p class="text-gray-500 text-center mb-8">请登录并继续.</p>
+            <form id="loginForm" class="space-y-5">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">账号</label>
+                    <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition" placeholder="请输入账号">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">密码</label>
+                    <input type="password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition" placeholder="请输入密码">
+                </div>
+                <button type="submit" class="w-full bg-primary text-white py-2 rounded-lg hover:bg-primary/90 transition-colors font-medium">
+                    登录
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="w-full py-4 text-center text-gray-400 text-sm">
+        © 2026 标图 版权所有
+    </footer>
+
+    <script>
+        const form = document.getElementById('loginForm');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('登录请求已发送（演示版）');
+        });
+    </script>
+</body>
+</html>
